@@ -76,4 +76,8 @@
 |  |
 | ------- |
 | [2974-minimum-number-game](https://github.com/m7hul/fluffy-chainsaw/tree/master/2974-minimum-number-game) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/m7hul/fluffy-chainsaw/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
